@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f05123;
+  --color-primary-soft: #ff4b4b;
+  --color-page: #020617;
+
+  --font-sans: "Montserrat", system-ui, sans-serif;
+}
+
+/* CÁC CLASS DÙNG @apply */
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl 
+    bg-primary px-6 py-3  font-semibold text-white 
+    shadow-lg shadow-red-900/40 hover:bg-primary-soft transition;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl 
+    bg-white/10 px-6 py-3  font-semibold text-white
+    backdrop-blur hover:bg-white/20 transition;
+}
